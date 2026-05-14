@@ -1,0 +1,52 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0.75rem 1rem;
+  border: 1px solid #dee2e6;
+  border-top: none;
+}
+
+.item:first-child {
+  border-top: 1px solid #dee2e6;
+  border-top-left-radius: 0.375rem;
+  border-top-right-radius: 0.375rem;
+}
+
+.item:last-child {
+  border-bottom-left-radius: 0.375rem;
+  border-bottom-right-radius: 0.375rem;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.meta {
+  font-size: 0.875em;
+  color: #6c757d;
+}
+
+.favoriteBtn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  border: 1px solid #dc3545;
+  transition: background-color 0.15s ease-in-out, color 0.15s ease-in-out;
+}
+
+.favoriteBtnActive {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.favoriteBtnInactive {
+  background-color: transparent;
+  color: #dc3545;
+}
+
+.favoriteBtnInactive:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
